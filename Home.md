@@ -2,4 +2,6 @@ Após conversarmos sobre o projeto, decidimos que iremos criar um software para 
 
 Link canva: https://www.canva.com/design/DAEpKbS4TBw/3uQdJvRt11jPUoBMuJFIHg/view?utm_content=DAEpKbS4TBw&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
 
+Link caso de uso: https://drive.google.com/file/d/1cJmnNJM0VkEeArL_bEqc_fUUiN4oMtbt/view?usp=sharing
+
 
