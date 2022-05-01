@@ -4,4 +4,9 @@ Link canva: https://www.canva.com/design/DAEpKbS4TBw/3uQdJvRt11jPUoBMuJFIHg/view
 
 Link caso de uso: https://drive.google.com/file/d/1cJmnNJM0VkEeArL_bEqc_fUUiN4oMtbt/view?usp=sharing
 
+Link diagrama de sequencia do caso de uso: https://drive.google.com/file/d/1M3Fhfcn6RyzbHbzEMsUWEgYlFnKyZSPf/view?usp=sharing
+
+Link diagrama de classe de projeto: https://drive.google.com/file/d/14d6wBzt4YsrTcp0CrDPenXjfedAn6QcZ/view?usp=sharing
+
+
 
