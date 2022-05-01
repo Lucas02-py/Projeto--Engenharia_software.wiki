@@ -6,7 +6,7 @@ Link caso de uso: https://drive.google.com/file/d/1cJmnNJM0VkEeArL_bEqc_fUUiN4oM
 
 Link diagrama de sequencia do caso de uso: https://drive.google.com/file/d/1M3Fhfcn6RyzbHbzEMsUWEgYlFnKyZSPf/view?usp=sharing
 
-Link diagrama de classe de projeto: https://drive.google.com/file/d/14d6wBzt4YsrTcp0CrDPenXjfedAn6QcZ/view?usp=sharing
+Link diagrama de classe de projeto: https://drive.google.com/file/d/1Vd5T_rMy5NorSh36y_clFdRviPtl70cn/view?usp=sharing
 
 
 
