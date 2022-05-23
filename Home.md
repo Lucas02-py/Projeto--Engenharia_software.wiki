@@ -9,4 +9,5 @@ Link diagrama de sequencia do caso de uso: https://drive.google.com/file/d/1M3Fh
 Link diagrama de classe de projeto: https://drive.google.com/file/d/1Vd5T_rMy5NorSh36y_clFdRviPtl70cn/view?usp=sharing
 
 
+[TG04- Casos de teste.pdf](https://github.com/Lucas02-py/Projeto--Engenharia_software/files/8758580/TG04-.Casos.de.teste.pdf)
 
